@@ -13,7 +13,7 @@ if st.button("Generate response"):
       model="openai/gpt-oss-120b",
       messages=[ {"role":"system","content":"You are a 10 years experienced Technical interview"},
 {"role":"user","content":prompt}],
-temperatur=0.7
+temperature=0.7
 )
       output=response.choices[0].message.content
       st.write(output)
