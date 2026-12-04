@@ -5,12 +5,12 @@ st.title("AI INTERVIEW ASSISTANT")
 st.caption("Created by KAVYAA")
 with st.sidebar:
     st.title("My Dashboard")
-with st.expander("My Profile"):
+    with st.expander("My Profile"):
         st.write("Name: Kavyaa")
         st.write("Year: 3rd Year")
         st.write("College: Sethu Institute Of Technology")
         st.write("Self Introduction: I am a B.Tech AI & DS student interested in learning new technologies.")
-with st.expander("Project Description"):
+        with st.expander("Project Description"):
         st.write("AI Interview Assistant")
         st.write("This application generates interview questions based on job role and difficulty using AI.")
 role=st.selectbox("Job role",
