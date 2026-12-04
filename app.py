@@ -10,9 +10,9 @@ with st.sidebar:
         st.write("Year: 3rd Year")
         st.write("College: Sethu Institute Of Technology")
         st.write("Self Introduction: I am a B.Tech AI & DS student interested in learning new technologies.")
-        with st.expander("Project Description"):
-            st.write("AI Interview Assistant")
-            st.write("This application generates interview questions based on job role and difficulty using AI.")
+    with st.expander("Project Description"):
+        st.write("AI Interview Assistant")
+        st.write("This application generates interview questions based on job role and difficulty using AI.")
 role=st.selectbox("Job role",
                   ["Python developer","Java Developer","Data Analyst","Full Stack Developer"])
 difficulty = st.selectbox("Difficulty",
